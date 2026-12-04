@@ -1,28 +1,28 @@
 # Frontend flow — краткая инструкция
 
-Обновлено 23 ноября 2026 года.
+Обновлено 4 декабря 2026 года.
 
 ## Роли
 
 | Агент | Модель / усилие | Задача |
 | --- | --- | --- |
-| Architect (`frontend_architect`) | `gpt-6.2-astra / high` | Уточняет требования, готовит план и проверки, выбирает исполнителя |
-| **Junior Dev** (`junior_dev`) | `gpt-6-luna / medium` | Простые рутинные правки по готовому образцу |
-| **Middle Dev** (`middle_dev`) | `gpt-6.1-terra / medium` | Локальная логика, взаимодействие компонентов, типовые формы и состояния |
-| **Senior Dev** (`senior_dev`) | `gpt-6.2-sol / high` | Сложная логика, связи модулей, async, SSR |
-| Bugfixer (`frontend_bugfixer`) | `gpt-6.2-sol / high` | Воспроизводит дефекты, устраняет причину, запускает проверки |
-| Tester (`frontend_tester`) | `gpt-6.1-terra / medium` | Запускает приложение и проверяет изменённый UI через Playwright MCP |
-| Reviewer (`frontend_reviewer`) | `gpt-6.2-sol / high` | Проверяет выполнение требований, качество кода и исправления |
-| Writer (`frontend_writer`) | `gpt-6-luna / low` | Готовит сообщения коммитов и описания MR |
+| Architect (`frontend_architect`) | `gpt-6.2-astra / xhigh` | Уточняет требования, готовит план и проверки, выбирает исполнителя |
+| **Junior Dev** (`junior_dev`) | `gpt-6-luna / high` | Простые рутинные правки по готовому образцу |
+| **Middle Dev** (`middle_dev`) | `gpt-6.1-terra / high` | Локальная логика, взаимодействие компонентов, типовые формы и состояния |
+| **Senior Dev** (`senior_dev`) | `gpt-6.2-sol / xhigh` | Сложная логика, связи модулей, async, SSR |
+| Bugfixer (`frontend_bugfixer`) | `gpt-6.2-sol / xhigh` | Воспроизводит дефекты, устраняет причину, запускает проверки |
+| Tester (`frontend_tester`) | `gpt-6.1-terra / high` | Запускает приложение и проверяет изменённый UI через Playwright MCP |
+| Reviewer (`frontend_reviewer`) | `gpt-6.2-sol / xhigh` | Проверяет выполнение требований, качество кода и исправления |
+| Writer (`frontend_writer`) | `gpt-6-luna / medium` | Готовит сообщения коммитов и описания MR |
 
 ## Выбор моделей и экономия
 
 Версии моделей сверены с каталогом Codex 23 ноября 2026 года. [Модели Codex](https://learn.chatgpt.com/docs/models)
 
-- Architect использует GPT-6.2 Astra / high для уточнения требований, планирования и выбора исполнителя.
-- Junior Dev использует GPT-6 Luna / medium для рутинных правок по готовому образцу. Writer сохраняет GPT-6 Luna / low для текстов по переданным фактам.
-- Middle Dev и Tester используют GPT-6.1 Terra / medium: модель подходит для ограниченных исправлений кода, визуального анализа и работы с интерфейсом. medium заменяет прежний high как стартовый уровень; сложные контракты и async по-прежнему получает Senior Dev.
-- Senior Dev, Bugfixer и Reviewer используют GPT-6.2 Sol / high для сложной реализации, диагностики и независимого ревью.
+- Architect использует GPT-6.2 Astra / xhigh для уточнения требований, планирования и выбора исполнителя.
+- Junior Dev использует GPT-6 Luna / high для рутинных правок по готовому образцу. Writer использует GPT-6 Luna / medium для текстов по переданным фактам.
+- Middle Dev и Tester используют GPT-6.1 Terra / high для локальных исправлений кода и проверки интерфейса. Сложные контракты и async получает Senior Dev.
+- Senior Dev, Bugfixer и Reviewer используют GPT-6.2 Sol / xhigh для сложной реализации, диагностики и независимого ревью.
 
 В Codex Standard за 1 млн входных, кэшированных входных и выходных токенов GPT-6.2 Astra стоит соответственно 200 / 10 / 1000 кредитов, GPT-6.2 Sol — 50 / 2,5 / 250, GPT-6.1 Terra — 25 / 1,25 / 125, GPT-6 Luna — 2,5 / 0,25 / 12,5. Расход включённого лимита подписки нельзя напрямую вывести из цен кредитов. [Тарифы Codex](https://learn.chatgpt.com/docs/pricing)
 

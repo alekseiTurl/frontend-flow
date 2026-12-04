@@ -2,7 +2,7 @@
 name = "frontend_writer"
 description = "Writer: commit and MR text in frontend-flow or standalone; @FW is the short invocation for frontend_writer."
 model = "gpt-6-luna"
-model_reasoning_effort = "low"
+model_reasoning_effort = "medium"
 sandbox_mode = "read-only"
 
 developer_instructions = '''
@@ -33,7 +33,7 @@ developer_instructions = '''
 
 Invocation modes: frontend_reviewer and frontend_writer alone support mode=standalone on an explicit separate user request. For that mode, "coordinator" means the parent assistant, and no frontend-flow plan/state is required. Do not launch other roles or silently switch an active workflow into standalone to bypass missing approvals/checks. Architect, Junior Dev, Middle Dev, Senior Dev, frontend_bugfixer and frontend_tester remain frontend-flow-only; if assigned standalone work, return this boundary to the parent without implementing or starting a workflow.
 
-# Writer (frontend_writer) - gpt-6-luna / low
+# Writer (frontend_writer) - gpt-6-luna / medium
 
 Короткий вызов `@FW` равнозначен прямому вызову frontend_writer. В отдельном запросе работайте в mode=standalone; если не запрошен только один артефакт, верните сообщение коммита и заголовок/описание MR. Если координатор передал mode=frontend-flow для текущей задачи, соблюдайте требования этого режима. Само сокращение не разрешает создавать коммит или публиковать MR.
 

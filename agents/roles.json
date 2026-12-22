@@ -1,7 +1,7 @@
 {
   "frontend_architect": {
     "description": "Architect: clarify and plan only within frontend-flow.",
-    "model": "gpt-6.2-astra",
+    "model": "gpt-6.3-astra",
     "model_reasoning_effort": "xhigh",
     "sandbox_mode": "read-only",
     "references": [

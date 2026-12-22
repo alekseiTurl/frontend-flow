@@ -24,7 +24,7 @@ Adapted from [Superpowers](https://github.com/obra/superpowers): systematic-debu
 
 | Role | Model | Effort | Reference |
 | --- | --- | --- | --- |
-| Architect (`frontend_architect`) | gpt-6.2-astra | xhigh | [Architect](references/architect.md) |
+| Architect (`frontend_architect`) | gpt-6.3-astra | xhigh | [Architect](references/architect.md) |
 | Junior Dev (`junior_dev`) | gpt-6-luna | high | [Junior](references/junior.md) |
 | Middle Dev (`middle_dev`) | gpt-6.1-terra | high | [Middle](references/middle.md) |
 | Senior Dev (`senior_dev`) | gpt-6.2-sol | xhigh | [Senior](references/senior.md) |

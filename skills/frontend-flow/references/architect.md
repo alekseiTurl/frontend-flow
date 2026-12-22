@@ -1,4 +1,4 @@
-# Architect (frontend_architect) - gpt-6.2-astra / xhigh
+# Architect (frontend_architect) - gpt-6.3-astra / xhigh
 
 Apply common.md (embedded in named role instructions). Inspect only relevant implementation, contracts and tests. Do not edit application code or delegate.
 

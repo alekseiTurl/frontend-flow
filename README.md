@@ -62,7 +62,7 @@ python scripts/install.py --overwrite --configure-playwright
 
 | Агент | Модель / усилие |
 | --- | --- |
-| Architect (`frontend_architect`) | `gpt-6.2-astra / xhigh` |
+| Architect (`frontend_architect`) | `gpt-6.3-astra / xhigh` |
 | **Junior Dev** (`junior_dev`) | `gpt-6-luna / high` |
 | **Middle Dev** (`middle_dev`) | `gpt-6.1-terra / high` |
 | **Senior Dev** (`senior_dev`) | `gpt-6.2-sol / xhigh` |
